@@ -1,6 +1,6 @@
-# etcd的组成部分
-
-```
+<details>
+<summary>etcd的组成部分</summary>
+<pre><code>
 http server/grpc server:
 	主要处理client的操作请求以及节点之间的数据同步和心跳保持
 
@@ -11,7 +11,10 @@ wal存储:
 	负责具体的数据保持存储操作
 	entry: 负责实际的日志数据存储
 	snapsort: 是对日志数据的状态存储以防止过多的数据存在
-```
+</code></pre>
+</details>
+
+
 
 
 
